@@ -1,6 +1,6 @@
 Step 3 is still quite boring may mix it up by adding some interesting ball reflection on the paddle
-`
-//Ball Collsion
+
+                //Ball Collsion
                 //Very simple collision with ball only uses rectangles
                 if (top.Intersects(ball.LocationRect))
                 {
@@ -33,5 +33,5 @@ Step 3 is still quite boring may mix it up by adding some interesting ball refle
                         ball.Direction.X -= .1f;
                     }
                     console.GameConsoleWrite("Paddle collision ballLoc:" + ball.Location + " paddleLoc:" + this.Location.ToString());
-`
+
 
